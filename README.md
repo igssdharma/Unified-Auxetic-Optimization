@@ -1,6 +1,6 @@
 # Unified-Auxetic-Optimization
 
-Python code and data for the manuscript *"A Unified Morphology-Space Framework for Surrogate-Based Multi-Objective Optimization of Auxetic Structures"* (Structural and Multidisciplinary Optimization).
+Python code and data for the manuscript *"A Unified Morphology-Space Framework for Surrogate-Based Multi-Objective Optimization of Auxetic Structures"* (Thin-Walled Structures).
 
 The framework encodes the double-arrowhead (DAH) and re-entrant honeycomb (RH) auxetic morphologies, together with the hybrid configurations between them, in a single continuous five-dimensional design space. A Gaussian process regression surrogate trained on high-fidelity crash and thermal simulations drives an NSGA-II search, and the objective space is interpreted with SHAP and anchored ICE.
 
